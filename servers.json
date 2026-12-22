@@ -6,7 +6,7 @@
     "status": 0,
     "recommend": true,
     "newstatus": true,
-    "edgar_host": "176.118.51.16",
+    "edgar_host": "178.130.53.58",
     "edgar_port": 2773,
     "id": 0
   }
